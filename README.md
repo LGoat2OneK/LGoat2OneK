@@ -9,7 +9,7 @@
 💡 𝖳𝗎𝗋𝗇𝗂𝗇𝗀 𝗂𝖽𝖾𝖺𝗌 𝗂𝗇𝗍𝗈 𝖿𝗎𝗅𝗅-𝗌𝗍𝖺𝖼𝗄 𝖺𝗉𝗉𝗅𝗂𝖼𝖺𝗍𝗂𝗈𝗇𝗌. 𝖤𝗑𝗉𝗅𝗈𝗋𝖾 𝗆𝗒 𝗉𝗋𝗈𝗃𝖾𝖼𝗍𝗌.
 ## 𝗖𝘂𝗿𝗿𝗲𝗻𝘁𝗹𝘆 𝘄𝗼𝗿𝗸𝗶𝗻𝗴 𝗼𝗻
 
-[![Auth UI Vue](https://img.sanishtech.com/u/fba8f72e31dc514fe77f4a620d308415.png)](https://lspd-active.ct.ws/)
+[![Auth UI Vue](https://cdn.discordapp.com/attachments/1213914693547065364/1475021752336908299/LAPD_Management_System.png?ex=699bf88e&is=699aa70e&hm=d09adaf8340b07c6000c366343ae3f6743a7c618718789914499c1d7a385181c&)](https://lspd-active.ct.ws/)
 
 ## 𝗠𝘆 𝗧𝗲𝗰𝗸 𝗦𝘁𝗮𝗰𝗸
 
