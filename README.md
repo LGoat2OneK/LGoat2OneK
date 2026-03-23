@@ -9,7 +9,7 @@
 💡 𝖳𝗎𝗋𝗇𝗂𝗇𝗀 𝗂𝖽𝖾𝖺𝗌 𝗂𝗇𝗍𝗈 𝖿𝗎𝗅𝗅-𝗌𝗍𝖺𝖼𝗄 𝖺𝗉𝗉𝗅𝗂𝖼𝖺𝗍𝗂𝗈𝗇𝗌. 𝖤𝗑𝗉𝗅𝗈𝗋𝖾 𝗆𝗒 𝗉𝗋𝗈𝗃𝖾𝖼𝗍𝗌.
 ## 𝗖𝘂𝗿𝗿𝗲𝗻𝘁𝗹𝘆 𝘄𝗼𝗿𝗸𝗶𝗻𝗴 𝗼𝗻
 
-[![Auth UI Vue](https://cdn.discordapp.com/attachments/1213914693547065364/1475021752336908299/LAPD_Management_System.png?ex=699bf88e&is=699aa70e&hm=d09adaf8340b07c6000c366343ae3f6743a7c618718789914499c1d7a385181c&)](https://lspd-active.ct.ws/)
+[![Maching Learning](https://cdn.discordapp.com/attachments/1213914693547065364/1485602131724730440/what-is-machine-learning-1024x683.png?ex=69c2764d&is=69c124cd&hm=d0fbecb5f52949cbb1eaf28f02c123a1431e9cbf7a2fa0709d60a993c418f500&)](https://github.com/OnlyLGoat/Starting-Machine-Learning)
 
 ## 𝗠𝘆 𝗧𝗲𝗰𝗸 𝗦𝘁𝗮𝗰𝗸
 
