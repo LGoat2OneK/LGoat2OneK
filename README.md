@@ -1,34 +1,81 @@
-# 𝖧𝖾𝗅𝗅𝗈, 𝖨'𝗆 𝖬𝗈𝗁𝖺𝗆𝖾𝖽
+# Hello, I'm Mohamed 👋
 
-𝖥𝗎𝗅𝗅-𝖲𝗍𝖺𝖼𝗄 𝖶𝖾𝖻 𝖣𝖾𝗏𝖾𝗅𝗈𝗉𝖾𝗋
+💻 Software Developer focused on building web applications (frontend & backend) and exploring AI automation.
 
-💻 𝖠 𝖿𝗎𝗅𝗅-𝗌𝗍𝖺𝖼𝗄 𝖽𝖾𝗏𝖾𝗅𝗈𝗉𝖾𝗋 𝗅𝖾𝖺𝗋𝗇𝖾𝗋 𝖻𝗎𝗂𝗅𝖽𝗂𝗇𝗀 𝗋𝖾𝖺𝗅 𝗐𝖾𝖻 𝖺𝗉𝗉𝗅𝗂𝖼𝖺𝗍𝗂𝗈𝗇𝗌.
+I work on real-world projects where I design APIs, manage databases, and build complete systems with clean and scalable logic.
 
-⚙️ 𝖥𝗋𝗈𝗇𝗍-𝖾𝗇𝖽 + 𝖡𝖺𝖼𝗄-𝖾𝗇𝖽 | 🚀 𝖯𝗋𝗈𝗃𝖾𝖼𝗍-𝖻𝖺𝗌𝖾𝖽 𝗅𝖾𝖺𝗋𝗇𝗂𝗇𝗀 | ☕️ 𝖢𝗈𝖽𝖾 + 𝖢𝗈𝖿𝖿𝖾𝖾
+---
 
-💡 𝖳𝗎𝗋𝗇𝗂𝗇𝗀 𝗂𝖽𝖾𝖺𝗌 𝗂𝗇𝗍𝗈 𝖿𝗎𝗅𝗅-𝗌𝗍𝖺𝖼𝗄 𝖺𝗉𝗉𝗅𝗂𝖼𝖺𝗍𝗂𝗈𝗇𝗌. 𝖤𝗑𝗉𝗅𝗈𝗋𝖾 𝗆𝗒 𝗉𝗋𝗈𝗃𝖾𝖼𝗍𝗌.
-## 𝗖𝘂𝗿𝗿𝗲𝗻𝘁𝗹𝘆 𝘄𝗼𝗿𝗸𝗶𝗻𝗴 𝗼𝗻
+## 🚀 What I Do
 
-[![Maching Learning](https://cdn.discordapp.com/attachments/1213914693547065364/1485602131724730440/what-is-machine-learning-1024x683.png?ex=69c2764d&is=69c124cd&hm=d0fbecb5f52949cbb1eaf28f02c123a1431e9cbf7a2fa0709d60a993c418f500&)](https://github.com/OnlyLGoat/Starting-Machine-Learning)
+- 🔧 Build full web applications (React, Node.js, Laravel)
+- ⚙️ Design and develop REST APIs
+- 🗄️ Work with databases (MySQL, MongoDB)
+- 🔐 Implement authentication systems (JWT, sessions)
+- 🤖 Explore AI automation and smart features in web apps
+- 🧠 Learn by building, debugging, and improving continuously
 
-## 𝗠𝘆 𝗧𝗲𝗰𝗸 𝗦𝘁𝗮𝗰𝗸
+---
 
-![HTML5](https://img.shields.io/badge/-HTML5-%23E44D27?style=flat-square&logo=html5&logoColor=ffffff)
-![CSS3](https://img.shields.io/badge/-CSS3-%231572B6?style=flat-square&logo=css3)
-![JavaScript](https://img.shields.io/badge/-JavaScript-%23F7DF1C?style=flat-square&logo=javascript&logoColor=000000&labelColor=%23F7DF1C&color=%23FFCE5A)
+## 📌 Current Focus
 
-![Static Badge](https://img.shields.io/badge/PHP-310059?logo=php)
-![Static Badge](https://img.shields.io/badge/Node%20JS-00612a?logo=node.js)
-![Static Badge](https://img.shields.io/badge/Express%20JS-00612a?logo=node.js)
+- AI automation in web applications  
+- Backend development & API design  
+- Building scalable and real-world projects  
 
-![React.js](https://img.shields.io/badge/-React.js-%23282C34?style=flat-square&logo=react)
-![Static Badge](https://img.shields.io/badge/Laravel-590000?logo=laravel)
-![Static Badge](https://img.shields.io/badge/Bootstrap-5c00de?logo=bootstrap)
+---
 
-![Static Badge](https://img.shields.io/badge/MySQL-ffffff?logo=mysql)
-![Static Badge](https://img.shields.io/badge/MongoDB-ffffff?logo=mongodb)
+## 🛠 Tech Stack
 
-![Git](https://img.shields.io/badge/-Git-%23F05032?style=flat-square&logo=git&logoColor=%23ffffff)
-![GitLab](https://img.shields.io/badge/-GitLab-FCA121?style=flat-square&logo=gitlab)
-![Static Badge](https://img.shields.io/badge/UML-948f00?logo=uml)
-![VS Code](https://img.shields.io/badge/-VSCode-%23007ACC?style=flat-square&logo=visual-studio-code)
+<div align="center">
+
+### Frontend
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" />
+
+---
+
+### Backend
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
+<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+
+---
+
+### Databases
+<img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
+
+---
+
+### Tools
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" />
+<img src="https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
+<img src="https://img.shields.io/badge/UML-FFCC00?style=for-the-badge&logo=uml&logoColor=black" />
+
+</div>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=OnlyLGoat&show_icons=true&hide_border=true&icon_color=79ff97&title_color=fff&bg_color=151515&text_color=9f9f9f" alt="OnlyLGoat's GitHub Stats" />
+  
+  <br/>
+  <br/>
+
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=OnlyLGoat&layout=compact&hide_border=true&icon_color=79ff97&title_color=fff&bg_color=151515&text_color=9f9f9f" alt="Most Used Languages" />
+  
+</div>
+
+## 📊 Mindset
+
+I learn by building real projects, solving problems, and improving every day.  
+My goal is to become a strong Software Engineer focused on building efficient and scalable systems.
