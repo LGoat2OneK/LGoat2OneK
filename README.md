@@ -66,7 +66,10 @@ I work on real-world projects where I design APIs, manage databases, and build c
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=OnlyLGoat&show_icons=true&hide_border=true&icon_color=79ff97&title_color=fff&bg_color=151515&text_color=9f9f9f" alt="OnlyLGoat's GitHub Stats" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=MedElAnani&bg_color=0d1117&color=a78bfa&line=7c3aed&point=f472b6&area=true&hide_border=true&area_color=7c3aed" width="100%"/>
+
+</div>
   
   <br/>
   <br/>
