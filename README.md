@@ -73,8 +73,6 @@ I work on real-world projects where I design APIs, manage databases, and build c
   
   <br/>
   <br/>
-
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=OnlyLGoat&layout=compact&hide_border=true&icon_color=79ff97&title_color=fff&bg_color=151515&text_color=9f9f9f" alt="Most Used Languages" />
   
 </div>
 
