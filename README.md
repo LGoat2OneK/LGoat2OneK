@@ -67,7 +67,15 @@ I work on real-world projects where I design APIs, manage databases, and build c
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MedElAnani&bg_color=0d1117&color=a78bfa&line=7c3aed&point=f472b6&area=true&hide_border=true&area_color=7c3aed" width="100%"/>
+<br/><br/>
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=MedElAnani&theme=highcontrast&hide_border=true&border_radius=5&card_width=1000)
+
+</div>
+
+<div align="center">
+
+![MedElAnani's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=MedElAnani&theme=high-contrast)
 
 </div>
   
