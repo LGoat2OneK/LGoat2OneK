@@ -1,90 +1,39 @@
-# Hello, I'm Mohamed 👋
+## Profile
 
-💻 Software Developer focused on building web applications (frontend & backend) and exploring AI automation.
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=lgoat2onek&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F206948282%3Fu%3Dcb908de58d93035615f95cc5fc79fdd950f5612a%26v%3D4" alt="lgoat2onek hero visual" />
+</p>
 
-I work on real-world projects where I design APIs, manage databases, and build complete systems with clean and scalable logic.
+**2OneK** · Frontend or full-stack engineer
 
----
+## About
 
-## 🚀 What I Do
+> Software Developer — Building web apps and exploring AI automation. Continuously improving my engineering skills to become a Software Engineer.
 
-- 🔧 Build full web applications (React, Node.js, Laravel)
-- ⚙️ Design and develop REST APIs
-- 🗄️ Work with databases (MySQL, MongoDB)
-- 🔐 Implement authentication systems (JWT, sessions)
-- 🤖 Explore AI automation and smart features in web apps
-- 🧠 Learn by building, debugging, and improving continuously
+*Small, useful work over vague claims.*
 
----
+## Stack
 
-## 📌 Current Focus
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) `Blade` ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) `EJS`
 
-- AI automation in web applications  
-- Backend development & API design  
-- Building scalable and real-world projects  
+## Signals
 
----
+<table>
+<tr><td align="center"><b>8</b><br/><sub>repos</sub></td><td align="center"><b>0</b><br/><sub>stars</sub></td><td align="center"><b>405</b><br/><sub>contributions</sub></td></tr>
+</table>
 
-## 🛠 Tech Stack
+## Projects
 
-<div align="center">
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=lgoat2onek&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F206948282%3Fu%3Dcb908de58d93035615f95cc5fc79fdd950f5612a%26v%3D4" alt="lgoat2onek projects visual" />
+</p>
 
-### Frontend
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" />
+## Contact
 
----
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=lgoat2onek&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F206948282%3Fu%3Dcb908de58d93035615f95cc5fc79fdd950f5612a%26v%3D4" alt="lgoat2onek social visual" />
+</p>
 
-### Backend
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+<a href="https://github.com/lgoat2onek">GitHub</a>
 
----
-
-### Databases
-<img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-
----
-
-### Tools
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" />
-<img src="https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-<img src="https://img.shields.io/badge/UML-FFCC00?style=for-the-badge&logo=uml&logoColor=black" />
-
-</div>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<br/><br/>
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=MedElAnani&theme=highcontrast&hide_border=true&border_radius=5&card_width=1000)
-
-</div>
-
-<div align="center">
-
-![MedElAnani's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=MedElAnani&theme=high-contrast)
-
-</div>
-  
-  <br/>
-  <br/>
-  
-</div>
-
-## 📊 Mindset
-
-I learn by building real projects, solving problems, and improving every day.  
-My goal is to become a strong Software Engineer focused on building efficient and scalable systems.
+<p align="center"><sub>2OneK · <a href="https://www.gitskins.com/readme-generator?template=community-abhishek-s-a7r4">Abhishek S</a> template by <a href="https://www.gitskins.com/creators/abhi312k5">@abhi312k5</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
