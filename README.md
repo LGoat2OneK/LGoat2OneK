@@ -1,9 +1,5 @@
 ## Profile
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=lgoat2onek&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F206948282%3Fu%3Dcb908de58d93035615f95cc5fc79fdd950f5612a%26v%3D4" alt="lgoat2onek hero visual" />
-</p>
-
 ## About
 
 > Software Developer — Building web apps and exploring AI automation. Continuously improving my engineering skills to become a Software Engineer.
