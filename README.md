@@ -1,31 +1,26 @@
-## Profile
+# Mohamed ELANANI aka LGoat
 
 ## About
 
-> Software Developer — Building web apps and exploring AI automation. Continuously improving my engineering skills to become a Software Engineer.
+I'm a **3rd-year Computer Engineering student** at ISGA Marrakech and a **Full-Stack Web Developer experienced** in building web apps with Next.js, TypeScript, React, Laravel, and Python. Beyond shipping clean full-stack software. 
 
-*Small, useful work over vague claims.*
+I enjoy exploring how systems operate under the hood strengthening my foundations in TCP/IP networking, UNIX/Windows systems administration, and cybersecurity while experimenting with AI agent workflows and custom scripting. Open to collaborating on challenging software engineering, infrastructure, and security projects.
 
-## Stack
+## Currently working on
 
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) `Blade` ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) `EJS`
+- Currently working on developing my fundamental knowledge in **TCP/IP**, **Windows Server & Systems Administration** to enhance my engineering foundation as I dive deeper into **networking and cybersecurity**.
 
-## Signals
+## Featured projects
 
-<table>
-<tr><td align="center"><b>8</b><br/><sub>repos</sub></td><td align="center"><b>0</b><br/><sub>stars</sub></td><td align="center"><b>405</b><br/><sub>contributions</sub></td></tr>
-</table>
+- [**EnGSKILLS**](https://github.com/LGoat2OneK/EnGSKILLS) — A structured catalogue of 115 engineering, design, marketing, and media skills with a static, searchable viewer.
+- [**PowerFleet-Incident-Management-System**](https://github.com/LGoat2OneK/PowerFleet-Incident-Management-System) — A state-of-the-art, AI-driven fleet incident management platform.
+- [**OFPPT Education Hub | PFF**](https://github.com/KHAOULAETTAHERI/ofppt-education-hub) — Collaborative Work and Academic Mentoring Platform - OFPPT
+- [**Student-Managment-System**](https://github.com/LGoat2OneK/Student-Managment-System) — Programme Python qui gère les élèves dans une école ( Version Tkinter/Console )
 
-## Projects
+## Tech stack
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=lgoat2onek&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F206948282%3Fu%3Dcb908de58d93035615f95cc5fc79fdd950f5612a%26v%3D4" alt="lgoat2onek projects visual" />
-</p>
+`React.js` · `Next.js` · `Laravel` · `MySQL` · `PostgreSQL` · `MongoDB` · `Drizzle ORM` · `Python`
 
-## Contact
+## Get in touch
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=lgoat2onek&theme=zen&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F206948282%3Fu%3Dcb908de58d93035615f95cc5fc79fdd950f5612a%26v%3D4" alt="lgoat2onek social visual" />
-</p>
-
-<a href="https://github.com/lgoat2onek">GitHub</a>
+[LinkedIn](https://www.linkedin.com/in/mohamed-elanani/) · [Email](mailto:1elanani.mohamed@gmail.com)
